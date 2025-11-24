@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+env/
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data
+data/frames/
+data/logs/
+data/*.npz
+
+# Model checkpoints
+saved_models/*.pt
+saved_models/*.pth
+saved_models/*.zip
+
+# Tensorboard logs
+runs/
+*.tfevents.*
+
+# OS files
+.DS_Store
+
+# IDE metadata
+.vscode/
+.idea/
